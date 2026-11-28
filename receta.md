@@ -55,3 +55,4 @@ Y por último, seamos honestos: es un plato súper rústico, generoso y divertid
 # consejo:
 
 * Si no tienes queso parmesano, puedes usar queso rallado o queso cheddar.
+* para mejorar sea presiso con la cantidad de ingrdientes si fe falta mal pero si te pasas es peor
